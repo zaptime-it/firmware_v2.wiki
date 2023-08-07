@@ -88,9 +88,9 @@ Now it’s time to solder the 2x4 2,54 female headers like the picture above. Al
 
 If you had chosen to use an IC-mount it’s time to place the MCP23017 remember that the MCP23017 has polarity, the dot on the main PCB must be corresponding to the dot on the MCP23017
 
-Solder the USB-C port, do not bend any of the pins. The USB-C port from the kit fits only with the correct polarity. 
-
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/usb-polarity.jpeg" width="250"/>
+
+Solder the USB-C port, do not bend any of the pins. The USB-C port from the kit fits only with the correct polarity. 
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2174.jpeg" width="500"/>
 
