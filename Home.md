@@ -64,35 +64,35 @@ Now it’s time for the resistors. **WARNING** R1 has polarity! Pin one must be 
 
 You can choose to use a precision IC-mount or solder the MCP23017 directly to the PCB. We prefer an IC-mount so if you need to change the IC in the future it’s an easy job, choose is yours ;) If you choose to use an IC-mount note that it has polarity! The MCP23017 has polarity as well, the dot on the main PCB notes for pin 1, the must be corresponding with the dot on the MCP23017.
 
-Next up is the 1N4001 diode, **WARNING** the diode also has polarity. Align the line on the 1N4001 with the line on the PCB.
-
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/diode-marking.jpeg" height="250"/>
 
-When placed correctly it should look like this:
+Next up is the 1N4001 diode, **WARNING** the diode also has polarity. Align the line on the 1N4001 with the line on the PCB.
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/overview-diode-resistors.jpeg" width="500"/>
 
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2167.jpeg" width="248" height="170"/> <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2168.jpeg" width="248" height="170"/>
+When placed correctly it should look like this:
 
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2170.jpeg" width="500"/>
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2167.jpeg" width="248" height="170"/> <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2168.jpeg" width="248" height="170"/>
 
 We recommended to use 2x8 2,54 male headers instead of 2 1x8 2,54 male headers on both sides of the Wemos S3 mini. This makes soldering the Wemos S3 Mini on the main PCB much easier.
 
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2170.jpeg" width="500"/>
+
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2171.jpeg" width="500"/>
 
-Now it’s time to solder the 2x4 2,54 female headers like the picture above.
+Now it’s time to solder the 2x4 2,54 female headers like the picture above. Also the 1x3 2,54 male headers can be placed, above the MCP2307 see picture below. The jumpers had to be placed in the down position, as close to the MCP23017
+
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/PL1-3.png" width="500"/>
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2173.jpeg" width="500"/>
 
 If you had chosen to use an IC-mount it’s time to place the MCP23017 remember that the MCP23017 has polarity, the dot on the main PCB must be corresponding to the dot on the MCP23017
 
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2174.jpeg" width="500"/>
-
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2172.jpeg" width="500"/>
-
 Solder the USB-C port, do not bend any of the pins. The USB-C port from the kit fits only with the correct polarity. 
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/usb-polarity.jpeg" width="250"/>
+
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2174.jpeg" width="500"/>
 
 Last but not least now the buttons can be mounted to the main PCB.
 
@@ -148,6 +148,12 @@ If you sure all displays will work properly it's time go on with the assembling 
 # Complete the assembling
 
 First, disassemble the displays and place all the 10mm female - female standoffs at the front of the main PCB with the 6mm screws. Keep in mind that at te corners at the back you have to use the 8mm female - male standoffs, this also applies to the middle 2 at the top of the back. At the bottom of the middle 2 you also have to use the 8mm female - male standoffs but these ones need a nut. Place on each 10mm standoff on the top of the standoffs an 1mm washer, place the displays on the top of them and mount them with the 6mm screws. But keep in mind that at the corners on the top of the fist (left corner) and last (right corner) display you don't use a screw yet, this is where the screw come to mount the front pcb in combination with acrylic front. Don't mount the front yet, we first have to mount the acrylic back with 8 6mm screws, after that it's time to mount the frond PCB in combination with acrylic front with the 4 8mm screws. Note that at the under corners you have to use an extra 1mm washer.
+
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2255.jpeg" width="500"/>
+
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2256.jpeg" width="500"/>
+
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2257.jpeg" width="500"/>
 
 After that your clock should look like this
 
