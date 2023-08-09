@@ -19,7 +19,7 @@ First of all, check we have all the necessary components.
 | 1     	| Main PCB                           	| 1          	|              	|                                                      	|
 | 2     	| Front PCB                          	| 1          	| Yes          	|                                                      	|
 | 3     	| Acryl front and back               	| 1          	| Yes          	|                                                      	|
-| 4     	| WeAct 2.13 inch B/W ePaper display 	| 7          	|              	| Buy at [AliExpress](.aliexpress.com/item/1005004644515880.html) Make sure you select the right version! B/W/R is not usable.	|
+| 4     	| WeAct 2.13 inch B/W ePaper display 	| 7          	|              	| Buy at [AliExpress](https://www.aliexpress.com/item/1005004644515880.html) Make sure you select the right version! B/W/R is not usable.	|
 | 5     	| 2x4pin 2.54mm Female Header        	| 7          	|              	| Included in required components set                  	|
 | 6     	| Wemos S3 Mini                      	| 1          	|              	| Buy at [Tinytronics (Dutch webshop)](https://www.tinytronics.nl/shop/nl/development-boards/microcontroller-boards/met-wi-fi/wemos-s3-mini-esp32-s3-v1.0.0)<br>Buy at [AliExpress](https://www.aliexpress.com/item/1005005449219195.html?)  	|
 | 7     	| 3pin 2.54mmm Male header           	| 3          	|              	| Included in required components set                  	|
