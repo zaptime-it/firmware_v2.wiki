@@ -52,7 +52,7 @@ First step is to solder the SMD capacitors on the front and back of the main PCB
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2161.jpeg" width="500"/>
 
-Next will be the LED’s (WS2812B) **WARNING** this component has polarity! The white triangle has to be in the right under corner!
+Next will be the LED’s (WS2812B) **WARNING** this component has polarity! The white triangle has to be in the lower right corner!
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2163.jpeg" width="500"/>
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2164.jpeg" width="500"/>
