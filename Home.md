@@ -62,7 +62,7 @@ Now it’s time for the resistors. **WARNING** R1 has polarity! Pin one must be 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2165.jpeg" width="500"/>
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2166.jpeg" width="500"/>
 
-You can choose to use a precision IC-mount or solder the MCP23017 directly to the PCB. We prefer an IC-mount so if you need to change the IC in the future it’s an easy job, choose is yours ;) If you choose to use an IC-mount note that it has polarity! The MCP23017 has polarity as well, the dot on the main PCB notes for pin 1, the must be corresponding with the dot on the MCP23017.
+You can choose to use a precision IC-mount or solder the MCP23017 directly to the PCB. We prefer an IC-mount so if you need to change the IC in the future it’s an easy job, the choice is yours ;) If you choose to use an IC-mount note that it has polarity! The MCP23017 has polarity as well, the dot on the main PCB notes for pin 1, the must be corresponding with the dot on the MCP23017.
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/diode-marking.jpeg" height="250"/>
 
