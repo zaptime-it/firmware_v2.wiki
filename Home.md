@@ -57,10 +57,10 @@ Next will be the LED’s (WS2812B) **WARNING** this component has polarity! The 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2163.jpeg" width="500"/>
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2164.jpeg" width="500"/>
 
-Now it’s time for the resistors. **WARNING** R1 has polarity! Pin one must be at the side where R1 is noted. The other resistors don’t have polarity but have different values, R2/R3 are 4K7 and R4 is 10K.
+Now it’s time for the resistors. **WARNING** R1 has polarity! Pin one (marked with a dot) should be at the side with the diagonal corner, next to the jumpers (opposite of the R1 marking).
+The other resistors don’t have polarity but have different values, R2/R3 are 4K7 and R4 is 10K.
 
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2165.jpeg" width="500"/>
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2166.jpeg" width="500"/>
+![IMG_1451](https://github.com/dsbaars/btclock_v2/assets/480514/ffbec8f4-3d6e-4fda-b9e8-59acebc343f5)
 
 You can choose to use a precision IC-mount or solder the MCP23017 directly to the PCB. We prefer an IC-mount so if you need to change the IC in the future it’s an easy job, the choice is yours ;) If you choose to use an IC-mount note that it has polarity! The MCP23017 has polarity as well, the dot on the main PCB notes for pin 1, the must be corresponding with the dot on the MCP23017.
 
