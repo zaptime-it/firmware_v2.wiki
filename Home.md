@@ -54,8 +54,7 @@ First step is to solder the SMD capacitors on the front and back of the main PCB
 
 Next will be the LED’s (WS2812B) **WARNING** this component has polarity! The white triangle has to be in the lower right corner!
 
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2163.jpeg" width="500"/>
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2164.jpeg" width="500"/>
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/overview-diode-resistors.jpeg" width="500"/>
 
 Now it’s time for the resistors. **WARNING** R1 has polarity! Pin one (marked with a dot) should be at the side with the diagonal corner, next to the jumpers (opposite of the R1 marking).
 The other resistors don’t have polarity but have different values, R2/R3 are 4K7 and R4 is 10K.
