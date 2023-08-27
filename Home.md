@@ -79,8 +79,6 @@ We recommended to use 2x8 2,54 male headers instead of 2 1x8 2,54 male headers o
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2170.jpeg" width="500"/>
 
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2171.jpeg" width="500"/>
-
 Now it’s time to solder the 2x4 2,54 female headers like the picture above. Also the 1x3 2,54 male headers can be placed, above the MCP2307 see picture below. The jumpers had to be placed in the down position, as close to the MCP23017
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/PL1-3.png" width="500"/>
