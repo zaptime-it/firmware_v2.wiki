@@ -85,8 +85,6 @@ Now it’s time to solder the 2x4 2,54 female headers like the picture above. Al
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/PL1-3.png" width="500"/>
 
-<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2173.jpeg" width="500"/>
-
 If you had chosen to use an IC-mount it’s time to place the MCP23017 remember that the MCP23017 has polarity, the dot on the main PCB must be corresponding to the dot on the MCP23017
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/usb-polarity.jpeg" width="250"/>
@@ -100,7 +98,7 @@ Last but not least now the buttons can be mounted to the main PCB.
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2172.jpeg" width="500"/>
 
 Now it's time to solder the 2X4 2.54 male headers to the e-Ink displays. The choice is yours whether you want to use the yellow ones or choose to use black headers. In our opinion it is more pleasant to choose the black one because most of the parts are black.
-
+ 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2175.jpeg" width="500"/>
 
 ***
