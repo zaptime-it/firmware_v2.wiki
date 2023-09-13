@@ -113,7 +113,7 @@ At the bottom of the middle 2 you also have to use the 8mm female - male standof
 
 Keep in mind that at the corners on the top of the first (left corner) and last (right corner) display you don't use a screw, this is where the screw come to mount the front pcb in combination with acrylic front. 
 
-![BTClock Screw Legend](https://github.com/dsbaars/btclock_v2/assets/480514/c235fc98-9165-4e0f-af4d-68f5f34d574c)
+![BTClock Screw Legend](https://github.com/dsbaars/btclock_v2/assets/480514/652e9572-4fb7-4b80-b3b6-4cb20246ca57)
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2255.jpeg" width="500"/>
 
