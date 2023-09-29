@@ -35,6 +35,7 @@
 |-------------	|------------------------------------------------------------------	|---	|
 | V.1-22      	| [0000000000000000000540c807c73e5a4ba24284ee351d287978e324a786dae3](https://mempool.space/block/0000000000000000000540c807c73e5a4ba24284ee351d287978e324a786dae3) 	|   	|
 | V.1-23      	| [00000000000000000001ac31d136df6577f457e683e8b98b03d628840a1d3b4c](https://mempool.space/block/00000000000000000001ac31d136df6577f457e683e8b98b03d628840a1d3b4c) 	| Added diode for reverse polarity protection   	|
+| V.1-40        | [00000000000000000001b035d353d599df6fa46122c07cf2036ae9959669a4b2](https://mempool.space/block/00000000000000000001b035d353d599df6fa46122c07cf2036ae9959669a4b2)  | Greater holes for diode and placement marking R1 |
 
 ![Board](https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2143.jpeg)
 
