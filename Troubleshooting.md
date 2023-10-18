@@ -1,3 +1,7 @@
+# My BTClock hangs sometimes
+
+In most cases the power supply is the issue, try another power supply. 5V and 1A should be sufficient, but not all power supplies provide stable power. Some users also reported reflashing the firmware with "erase data"-enabled as a solution. 
+
 # My computer does not see the device for flashing
 
 Make sure you use the USB-C port of the Wemos S3 mini (on the side). The USB-C port on the back of the PCB is only for power-supply.
