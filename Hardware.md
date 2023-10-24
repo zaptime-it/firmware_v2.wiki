@@ -19,7 +19,7 @@
 | 15    	| 10 pin Resistor Array 10k ohm      	| 1          	|              	| Included in required components set                  	|
 | 16    	| USB-C 2-pin port                   	| 1          	| Yes          	| Included in required components set                  	|
 | 17    	| WS2812B 5050 LEDs                  	| 4          	|              	| Included in required components set                  	|
-| 18    	| M3x1 spacer                        	| 28         	|              	| Included in screw set                                	|
+| 18    	| M3x6x1 spacer (washer)              	| 28         	|              	| Included in screw set                                	|
 | 19    	| M3x6 standoff M-F                  	| 4          	|              	| Included in screw set                                	|
 | 20    	| M3x6 screw                         	| 56         	|              	| Included in screw set                                	|
 | 21    	| M3x8 standoff M-F                  	| 8          	|              	| Included in screw set                                	|
