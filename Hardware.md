@@ -58,7 +58,7 @@ Next will be the LED’s (WS2812B) **WARNING** this component has polarity! The 
 
 ## Solder through hole components
 
-Now it’s time for the resistors. **WARNING** R1 has polarity! Pin one (marked with a dot) should be at the side with the diagonal corner, next to the jumpers (opposite of the R1 marking).
+Now it’s time for the resistors. **WARNING** R1 has polarity! Pin one (marked with a dot) should be at the side with the diagonal corner, next to the jumpers.
 The other resistors don’t have polarity but have different values, R2/R3 are 4K7 and R4 is 10K.
 
 ![IMG_1451](https://github.com/dsbaars/btclock_v2/assets/480514/ffbec8f4-3d6e-4fda-b9e8-59acebc343f5)
