@@ -1,6 +1,6 @@
 ## Web installer
 
-**BETA**: You can now install the BTClock firmware directly from your browser (only Chrome/Chromium and Microsoft Edge for now) using https://btclock.github.io/web-flasher/
+You can now install the BTClock firmware directly from your browser (only Chrome/Chromium and Microsoft Edge for now) using https://btclock.github.io/web-flasher/
 
 The first time you have to put the S3 mini in to boot mode:
 Press both buttons at the same time (RST/BOOT), then first release the RST button and then the boot button.
