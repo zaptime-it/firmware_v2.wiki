@@ -24,9 +24,10 @@
 | 20    	| M3x6 screw                         	| 56         	|              	| Included in screw set                                	|
 | 21    	| M3x8 standoff M-F                  	| 8          	|              	| Included in screw set                                	|
 | 22    	| M3x10 standoff F-F                 	| 28         	|              	| Included in screw set                                	|
-| 23    	| M3x10 screw                        	| 4          	|              	| Included in screw set                                	|
-| 24    	| M3 nut                             	| 2          	|              	| Included in screw set                                	|
-| 25    	| 1N4001 diode                        	| 1          	|              	| Included in required components set (since V.1-23)                               	|
+| 23    	| M3x12 standoff F-F                 	| 2         	|              	| Included in screw set                                    |
+| 24    	| M3x10 screw                        	| 4          	|              	| Included in screw set                                	|
+| 25    	| M3 nut                             	| 2          	|              	| Included in screw set                                	|
+| 26    	| 1N4001 diode                        	| 1          	|              	| Included in required components set (since V.1-23)                               	|
 ---
 
 # Board revisions
