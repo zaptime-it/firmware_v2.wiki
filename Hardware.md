@@ -46,6 +46,9 @@ This instruction will guide you through the building process. Please read carefu
 
 ## Solder SMD components
 
+*Note*: The bare PCB without SMD components isn't sold anymore since november 2023. 
+You might still have the SMD components in the plastic box, but you don't need them.
+
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2158.jpeg" width="500"/>
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2159.jpeg" width="500"/>
 
