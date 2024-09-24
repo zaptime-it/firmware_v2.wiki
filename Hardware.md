@@ -126,6 +126,14 @@ Keep in mind that at the corners on the top of the first (left corner) and last 
 
 <img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2257.jpeg" width="500"/>
 
+## Pre-soldered everything version
+
+If you have the pre-soldered everything version, you only need to solder the Wemos S3 Mini.
+
+<img src="https://github.com/dsbaars/btclock_v2/blob/main/doc/IMG_2170.jpeg" width="500"/>
+
+And then you can test the ePaper displays.
+
 ## Complete assembly
 
 First fasten the acrylic back with 8x M3x6mm screws, after that you fasten Front PCB in combination with acrylic front with the 4x M3x8mm screws. Note that at the bottom corners you have to use an extra 1mm washer.
