@@ -7,7 +7,7 @@
 | **#** 	| **Part**                           	| **Amount** 	| **Optional** 	| **Remarks**                                          	|
 |-------	|------------------------------------	|------------	|--------------	|------------------------------------------------------	|
 | 1.     	| Main PCB                           	| 1          	|              	|                                                      	|
-| 2.     	| ePaper displays                   	| 7          	| Yes          	|                                                      	|
+| 2.     	| ePaper displays                   	| 7          	|          	|                                                      	|
 | 3.     	| Front PCB                     	| 1          	| Yes          	|                                                      	|
 | 4.     	| Acryl front and back               	| 1          	| Yes          	|                                                      	|
 | 5.     	| M3x6 standoff M-F                  	| 4          	|              	| Included in screw set                                	|
